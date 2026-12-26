@@ -1,0 +1,27 @@
+{
+  "name": "オレイジョウ｜保護者・地域へのお礼状",
+  "short_name": "オレイジョウ",
+  "description": "場面：ゲストティーチャー・登下校の見守り・学校ボランティア・職場体験の事業所・寄贈（本・物品）・PTA役員・行事の手伝い・読み聞かせ・地域行事への招待・そのほか。相手：名前（個人・団体）・肩書・住所（宛名用）。中身：いつ・何をしてもらったか",
+  "id": "/oreijou/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#b45309",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
